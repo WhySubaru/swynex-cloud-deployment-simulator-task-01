@@ -1,0 +1,23 @@
+flowchart TB
+    actor["Demo operator / reviewer"]
+    browser["Browser session<br/>Local operator context"]
+    subgraph ID["IDENTITY BOUNDARY — SIMULATED" ]
+      actor --> browser
+      policy["Local demo access policy<br/>No login service / no real credentials"]
+      browser --> policy
+    end
+    subgraph NET["NETWORK BOUNDARY — LOCAL ONLY"]
+      server["Static local web server<br/>127.0.0.1:8000"]
+      app["Browser application<br/>CSV parser + validation + analytics"]
+      server --> app
+      browser -->|"HTTP on loopback"| server
+      app -. "No outbound calls" .-> blocked["External network / cloud APIs<br/>Not used"]
+    end
+    subgraph DATA["STORAGE BOUNDARY — LOCAL FILES" ]
+      input[("input/practice-data.csv<br/>Original supplied input · read-only by workflow")]
+      output[("output/<br/>Processed data + summaries")]
+      evidence[("evidence/<br/>Validation logs + report")]
+    end
+    input -->|"Fetch / manual upload"| app
+    app -->|"Browser download / local script output"| output
+    app --> evidence

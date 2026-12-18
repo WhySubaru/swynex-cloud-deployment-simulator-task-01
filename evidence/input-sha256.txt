@@ -1,0 +1,2 @@
+005bd74e05452f0f2dbb647802de6d5a595df94f0563b528e2295dc3619d7be2  /mnt/data/practice-data.csv
+005bd74e05452f0f2dbb647802de6d5a595df94f0563b528e2295dc3619d7be2  /mnt/data/SWYNEX_TASK_01/input/practice-data.csv

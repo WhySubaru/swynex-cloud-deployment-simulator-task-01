@@ -1,0 +1,45 @@
+{
+  "source_file": "input/practice-data.csv",
+  "record_count": 24,
+  "requests_total": 111757,
+  "storage_gb_total": 164.0,
+  "unit_cost_average_source_value": 26.375,
+  "unit_cost_interpretation": "Source value only; currency and billing period unspecified.",
+  "components": [
+    {
+      "component": "compute",
+      "records": 7,
+      "requests_total": 33206,
+      "storage_gb_total": 39.0,
+      "unit_cost_average_source_value": 25.286
+    },
+    {
+      "component": "network",
+      "records": 7,
+      "requests_total": 29699,
+      "storage_gb_total": 54.0,
+      "unit_cost_average_source_value": 26.0
+    },
+    {
+      "component": "storage",
+      "records": 10,
+      "requests_total": 48852,
+      "storage_gb_total": 71.0,
+      "unit_cost_average_source_value": 27.4
+    }
+  ],
+  "environments": [
+    {
+      "environment": "local",
+      "records": 11,
+      "requests_total": 51163,
+      "storage_gb_total": 62.0
+    },
+    {
+      "environment": "preview",
+      "records": 13,
+      "requests_total": 60594,
+      "storage_gb_total": 102.0
+    }
+  ]
+}

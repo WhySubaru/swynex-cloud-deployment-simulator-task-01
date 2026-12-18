@@ -1,0 +1,10 @@
+SWYNEX TASK 01 — LOCAL STATIC SERVER ROUTE CHECK
+Server: Python http.server bound to 127.0.0.1:8765
+
+GET /app/                         HTTP 200 text/html
+GET /app/styles.css               HTTP 200 text/css
+GET /app/app.js                   HTTP 200 text/javascript
+GET /input/practice-data.csv      HTTP 200 text/csv
+GET /architecture/architecture.svg HTTP 200 image/svg+xml
+
+Result: 5/5 routes returned HTTP 200.

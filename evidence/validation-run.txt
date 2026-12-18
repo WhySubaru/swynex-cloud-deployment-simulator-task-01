@@ -1,0 +1,20 @@
+SWYNEX TASK 01 — VALIDATION RUN
+Source: input/practice-data.csv
+Generated (UTC): 2026-12-18T06:51:56.704906+00:00
+
+TEST RESULTS:
+[PASS] CSV schema | Expected: component, environment, requests, storage_gb, unit_cost | Observed: component, environment, requests, storage_gb, unit_cost
+[PASS] Required values are present | Expected: 0 blank required cells | Observed: 0 blank required cells across 24 records
+[PASS] Numeric and non-negative values | Expected: All 3 numeric fields parse and are >= 0 | Observed: 0 invalid numeric values
+[PASS] Allowed categories | Expected: component in compute/network/storage; environment in local/preview | Observed: 0 unexpected category combinations
+[PASS] Practice sample row count | Expected: 24 data records (supplied sample baseline) | Observed: 24 data records
+[PASS] Output generation | Expected: Processed CSV and 3 summary artefacts exist | Observed: All expected output artefacts created
+
+SUMMARY: 6 passed; 0 failed.
+
+DATA SUMMARY:
+Records: 24
+Requests total: 111757
+Storage total (GB): 164.0
+Average unit_cost (source value): 26.375
+Note: unit_cost currency and billing period are unspecified.

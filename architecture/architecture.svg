@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
+<title id="title">SWYNEX Cloud Deployment Simulator architecture</title>
+<desc id="desc">Local-only practice data workflow showing simulated identity, loopback network, and local storage boundaries.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f9fd"/><stop offset="1" stop-color="#eef2fa"/></linearGradient>
+  <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#26395f"/><stop offset="1" stop-color="#405fa4"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#263858" flood-opacity=".09"/></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7485a5"/></marker>
+  <style>
+    .h{font:700 25px Arial,sans-serif;fill:#17243d}.sub{font:14px Arial,sans-serif;fill:#73819a}.boundary{font:700 14px Arial,sans-serif;letter-spacing:1.5px;fill:#4c628b}.label{font:700 16px Arial,sans-serif;fill:#243550}.small{font:13px Arial,sans-serif;fill:#687791}.tiny{font:12px Arial,sans-serif;fill:#8794aa}.node{fill:#fff;stroke:#dce3ef;stroke-width:1.5;rx:13;filter:url(#shadow)}.flow{fill:none;stroke:#7485a5;stroke-width:2.5;marker-end:url(#arrow)}.dash{fill:none;stroke:#bd8e59;stroke-width:2;stroke-dasharray:8 7}
+  </style>
+</defs>
+<rect width="1440" height="920" fill="url(#bg)"/>
+<rect x="0" y="0" width="1440" height="115" fill="url(#head)"/>
+<text x="70" y="53" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#b8c8ed">SWYNEX TECHNOLOGIES · CLOUD COMPUTING INTERNSHIP</text>
+<text x="70" y="88" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">Task 01 — Simulated Deployment Architecture</text>
+<text x="1370" y="65" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#cbd7ef">LOCAL / SANDBOX ONLY</text>
+
+<!-- Identity boundary -->
+<rect x="70" y="155" width="390" height="235" rx="18" fill="#f1f4ff" stroke="#9eb1e9" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="95" y="190" class="boundary">01 · IDENTITY BOUNDARY</text>
+<text x="95" y="213" class="tiny">SIMULATED ACCESS CONTEXT</text>
+<rect x="105" y="246" width="145" height="100" class="node"/>
+<circle cx="177" cy="278" r="13" fill="#e5ebff"/><path d="M155 316c2-18 42-18 44 0" fill="none" stroke="#5878d7" stroke-width="5" stroke-linecap="round"/>
+<text x="177" y="334" text-anchor="middle" class="small">Demo operator</text>
+<rect x="280" y="246" width="150" height="100" class="node"/>
+<rect x="337" y="264" width="36" height="27" rx="4" fill="#e7edff" stroke="#6682da"/><path d="M343 297h24M355 291v6" stroke="#6682da" stroke-width="2"/>
+<text x="355" y="319" text-anchor="middle" class="small">Browser session</text>
+<path d="M250 296H276" class="flow"/>
+<text x="265" y="278" text-anchor="middle" class="tiny">uses</text>
+<text x="265" y="370" text-anchor="middle" class="tiny">No login provider or real credentials</text>
+
+<!-- Network boundary -->
+<rect x="500" y="155" width="870" height="420" rx="18" fill="#f0f8ff" stroke="#8ebbdc" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="525" y="190" class="boundary">02 · NETWORK BOUNDARY</text>
+<text x="525" y="213" class="tiny">LOOPBACK ONLY · NO EXTERNAL API OR CLOUD ENDPOINT</text>
+<rect x="550" y="262" width="205" height="125" class="node"/>
+<rect x="627" y="280" width="50" height="34" rx="5" fill="#e7f2ff" stroke="#5495c5" stroke-width="2"/><path d="M637 321h30M652 314v7" stroke="#5495c5" stroke-width="2"/>
+<text x="652" y="346" text-anchor="middle" class="label">Static web server</text><text x="652" y="367" text-anchor="middle" class="small">127.0.0.1:8000</text>
+<rect x="850" y="262" width="235" height="125" class="node"/>
+<rect x="940" y="279" width="55" height="37" rx="5" fill="#e8f5f1" stroke="#36a48e" stroke-width="2"/><path d="M948 289h39M948 298h28M948 307h33" stroke="#36a48e" stroke-width="2"/>
+<text x="967" y="346" text-anchor="middle" class="label">Browser application</text><text x="967" y="367" text-anchor="middle" class="small">Parse · Validate · Summarize</text>
+<path d="M430 296H544" class="flow"/><text x="487" y="248" text-anchor="middle" class="tiny">opens app</text>
+<path d="M755 324H845" class="flow"/><text x="800" y="305" text-anchor="middle" class="tiny">HTTP</text>
+<rect x="1160" y="262" width="165" height="125" rx="13" fill="#fff8ed" stroke="#e6c99c" stroke-width="1.5"/>
+<circle cx="1242" cy="294" r="15" fill="#fff0d7"/><path d="M1235 287l14 14m0-14l-14 14" stroke="#c48b3e" stroke-width="3"/>
+<text x="1242" y="333" text-anchor="middle" class="label">External services</text><text x="1242" y="354" text-anchor="middle" class="small">Not accessed</text>
+<path d="M1085 324H1154" class="dash"/><text x="1120" y="303" text-anchor="middle" class="tiny">blocked</text>
+<rect x="550" y="430" width="205" height="85" rx="12" fill="#fff" stroke="#dce3ef" stroke-width="1.5"/>
+<text x="652" y="463" text-anchor="middle" class="label">Local access policy</text><text x="652" y="486" text-anchor="middle" class="small">Documented demo assumption</text>
+<path d="M652 387V424" class="flow"/>
+<text x="525" y="546" class="small">The local web server only serves project files; data processing runs inside the browser.</text>
+
+<!-- Storage boundary -->
+<rect x="70" y="625" width="1300" height="220" rx="18" fill="#f2fbf8" stroke="#8bcbbb" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="95" y="660" class="boundary">03 · STORAGE BOUNDARY</text>
+<text x="95" y="683" class="tiny">PROJECT-DIRECTORY FILES · ORIGINAL INPUT PRESERVED</text>
+<rect x="115" y="710" width="285" height="100" class="node"/>
+<path d="M145 739h38l10 10h42v35h-90z" fill="#eaf0ff" stroke="#6883d9" stroke-width="2"/>
+<text x="270" y="750" class="label">Original input</text><text x="270" y="774" class="small">input/practice-data.csv</text><text x="270" y="793" class="tiny">Read-only workflow</text>
+<rect x="575" y="710" width="285" height="100" class="node"/>
+<path d="M605 741h52v38h-52zM612 733h52v38" fill="#e9f7f3" stroke="#30a18a" stroke-width="2"/>
+<text x="700" y="750" class="label">Generated outputs</text><text x="700" y="774" class="small">output/*.csv · summary.json</text><text x="700" y="793" class="tiny">Processed data and aggregates</text>
+<rect x="1035" y="710" width="285" height="100" class="node"/>
+<path d="M1065 735h48v42h-48zM1075 746h28m-28 9h28m-28 9h20" fill="none" stroke="#b58b4c" stroke-width="2"/>
+<text x="1155" y="750" class="label">Evidence &amp; reports</text><text x="1155" y="774" class="small">validation/ · evidence/</text><text x="1155" y="793" class="tiny">Test results and execution log</text>
+<path d="M400 760H568" class="flow"/><text x="484" y="742" text-anchor="middle" class="tiny">process</text>
+<path d="M860 760H1028" class="flow"/><text x="944" y="742" text-anchor="middle" class="tiny">record</text>
+<path d="M257 704V600H967V394" class="flow"/><text x="610" y="590" text-anchor="middle" class="tiny">selected / fetched CSV input</text>
+<path d="M967 515V605H717V704" class="flow"/><path d="M967 515V615H1177V704" class="flow"/>
+<text x="70" y="890" font-family="Arial,sans-serif" font-size="12" fill="#8290a6">Scope note: identity, network and storage are demonstrated as local logical boundaries; no real cloud resources are provisioned.</text>
+</svg>

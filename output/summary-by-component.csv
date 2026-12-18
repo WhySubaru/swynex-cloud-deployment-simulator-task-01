@@ -1,0 +1,4 @@
+component,records,requests_total,storage_gb_total,unit_cost_average_source_value
+compute,7,33206,39.0,25.286
+network,7,29699,54.0,26.0
+storage,10,48852,71.0,27.4
